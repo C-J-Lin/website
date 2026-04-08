@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curtis Lin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --text: #1a1a18;
+      --muted: #6b6b67;
+      --border: #e0ddd8;
+      --bg: #faf9f7;
+      --accent: #2a4a8c;
+      --link-hover: #1a306b;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #ede9e3;
+        --muted: #9b978f;
+        --border: #2e2c28;
+        --bg: #141412;
+        --accent: #7aa2e0;
+        --link-hover: #a3bfef;
+      }
+    }
+
+    body {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: 18px;
+      line-height: 1.75;
+      color: var(--text);
+      background: var(--bg);
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 80px 32px 120px;
+    }
+
+    nav {
+      display: flex;
+      gap: 28px;
+      margin-bottom: 72px;
+      font-family: 'DM Mono', monospace;
+      font-size: 12px;
+      font-weight: 300;
+      letter-spacing: 0.06em;
+      text-transform: lowercase;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+
+    nav a:hover, nav a.active {
+      color: var(--text);
+    }
+
+    h1 {
+      font-family: 'EB Garamond', serif;
+      font-size: 28px;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px;
+      font-weight: 300;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      text-transform: lowercase;
+      margin-bottom: 40px;
+    }
+
+    p {
+      margin-bottom: 20px;
+      color: var(--text);
+    }
+
+    .section {
+      margin-top: 64px;
+    }
+
+    .section-label {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px;
+      font-weight: 300;
+      letter-spacing: 0.1em;
+      text-transform: lowercase;
+      color: var(--muted);
+      margin-bottom: 28px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .project {
+      margin-bottom: 36px;
+    }
+
+    .project-name {
+      font-size: 18px;
+      font-weight: 500;
+      margin-bottom: 4px;
+    }
+
+    .project-name a {
+      color: var(--text);
+      text-decoration: none;
+      border-bottom: 1px solid var(--border);
+      transition: border-color 0.15s, color 0.15s;
+    }
+
+    .project-name a:hover {
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .project-desc {
+      font-size: 16px;
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+
+    .contact {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-family: 'DM Mono', monospace;
+      font-size: 12px;
+      font-weight: 300;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 24px;
+    }
+
+    .contact a {
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+
+    .contact a:hover {
+      color: var(--text);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+
+    a:hover {
+      color: var(--link-hover);
+    }
+
+    @media (max-width: 480px) {
+      body { padding: 48px 20px 80px; }
+      nav { margin-bottom: 52px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="active">home</a>
+    <a href="projects.html">projects</a>
+  </nav>
+
+  <h1>Curtis Lin</h1>
+  <p class="subtitle">VC analyst · GTM operator · NYU stern</p>
+
+  <p>
+    I've spent my career at the intersection of building and backing — co-founding a B2B automotive software company in high school, evaluating 50+ investments at 7BC Venture Capital, and running financial infrastructure at Golub Capital.
+  </p>
+
+  <p>
+    Currently, I'm focused on early-stage enterprise venture, GTM operations, and anything at the edge of a market that hasn't been named yet. I've lived between China, Taiwan, the US, and Abu Dhabi — which means I think in arbitrage by default.
+  </p>
+
+  <p>
+    I'm also a teaching assistant for NYU Stern's MBA program on FDI and corporate strategy in the Middle East with Vice Dean J. Timmons, and I keep one foot in automotive — advising dealers, flipping cars, finding edges.
+  </p>
+
+  <div class="contact">
+    <span>Brooklyn, NY</span>
+    <a href="mailto:curtislin@nyu.edu">curtislin@nyu.edu</a>
+    <a href="https://github.com/C-J-Lin" target="_blank">github</a>
+    <a href="https://linkedin.com/in/curtislin" target="_blank">linkedin</a>
+  </div>
+
+</body>
+</html>

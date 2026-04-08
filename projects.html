@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects · Curtis Lin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --text: #1a1a18;
+      --muted: #6b6b67;
+      --border: #e0ddd8;
+      --bg: #faf9f7;
+      --accent: #2a4a8c;
+      --link-hover: #1a306b;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #ede9e3;
+        --muted: #9b978f;
+        --border: #2e2c28;
+        --bg: #141412;
+        --accent: #7aa2e0;
+        --link-hover: #a3bfef;
+      }
+    }
+
+    body {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: 18px;
+      line-height: 1.75;
+      color: var(--text);
+      background: var(--bg);
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 80px 32px 120px;
+    }
+
+    nav {
+      display: flex;
+      gap: 28px;
+      margin-bottom: 72px;
+      font-family: 'DM Mono', monospace;
+      font-size: 12px;
+      font-weight: 300;
+      letter-spacing: 0.06em;
+      text-transform: lowercase;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+
+    nav a:hover, nav a.active {
+      color: var(--text);
+    }
+
+    h1 {
+      font-family: 'EB Garamond', serif;
+      font-size: 28px;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      margin-bottom: 48px;
+    }
+
+    .project {
+      margin-bottom: 48px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .project:last-child {
+      border-bottom: none;
+    }
+
+    .project-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 10px;
+      gap: 16px;
+    }
+
+    .project-name {
+      font-size: 20px;
+      font-weight: 500;
+    }
+
+    .project-name a {
+      color: var(--text);
+      text-decoration: none;
+      border-bottom: 1px solid var(--border);
+      transition: border-color 0.15s, color 0.15s;
+    }
+
+    .project-name a:hover {
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .project-tag {
+      font-family: 'DM Mono', monospace;
+      font-size: 10px;
+      font-weight: 300;
+      letter-spacing: 0.08em;
+      text-transform: lowercase;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .project-desc {
+      font-size: 17px;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    @media (max-width: 480px) {
+      body { padding: 48px 20px 80px; }
+      nav { margin-bottom: 52px; }
+      .project-header { flex-direction: column; gap: 4px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">home</a>
+    <a href="projects.html" class="active">projects</a>
+  </nav>
+
+  <h1>Projects</h1>
+
+  <div class="project">
+    <div class="project-header">
+      <div class="project-name"><a href="https://github.com/C-J-Lin" target="_blank">AutoCompanion</a></div>
+      <span class="project-tag">2019 – 2021</span>
+    </div>
+    <p class="project-desc">
+      Co-founded a B2B financial software platform for automotive dealers in high school. Built the CRM, negotiated with JD Power, and scaled from $5K to $100K in monthly sales within a year — while still attending school full time.
+    </p>
+  </div>
+
+  <div class="project">
+    <div class="project-header">
+      <div class="project-name">Gold Juice</div>
+      <span class="project-tag">personal</span>
+    </div>
+    <p class="project-desc">
+      An API-based web scraper that finds real-time arbitrage opportunities in physical gold, silver, and platinum markets. Identifies pricing gaps between dealers for profitable resale.
+    </p>
+  </div>
+
+  <div class="project">
+    <div class="project-header">
+      <div class="project-name">Satellite Image Alignment</div>
+      <span class="project-tag">active</span>
+    </div>
+    <p class="project-desc">
+      Automating spatial alignment and change detection in satellite imagery — the kind analysts at hedge funds and defense orgs do manually to track parking lots, equipment movement, and site activity over time. Built for multi-pass, variable-orientation datasets.
+    </p>
+  </div>
+
+  <div class="project">
+    <div class="project-header">
+      <div class="project-name">Used Car Pricing Model</div>
+      <span class="project-tag">capstone</span>
+    </div>
+    <p class="project-desc">
+      OLS regression and AI/ML predictive model built on CarGurus and Mannheim Used Car Index data, forecasting used vehicle prices against inflation and durable goods cycles. NYU Stern capstone.
+    </p>
+  </div>
+
+  <div class="project">
+    <div class="project-header">
+      <div class="project-name"><a href="https://nyuad-space.github.io/" target="_blank">NYUAD.space</a></div>
+      <span class="project-tag">rocketry</span>
+    </div>
+    <p class="project-desc">
+      Helped establish the NYU Abu Dhabi rocketry club. Built Haloship, the UAE's first collegiate high-powered rocket — 2nd place for the Dr. Gil Moore Award for Innovation at the 2023 Spaceport America Cup. Also collaborated with NASA JPL on a field-resettable hold down release mechanism.
+    </p>
+  </div>
+
+</body>
+</html>
