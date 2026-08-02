@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Work Experience · Curtis Lin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --text: #1a1a18;
+      --muted: #6b6b67;
+      --border: #e0ddd8;
+      --bg: #faf9f7;
+      --accent: #2a4a8c;
+      --link-hover: #1a306b;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #ede9e3;
+        --muted: #9b978f;
+        --border: #2e2c28;
+        --bg: #141412;
+        --accent: #7aa2e0;
+        --link-hover: #a3bfef;
+      }
+    }
+
+    body {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: 18px;
+      line-height: 1.75;
+      color: var(--text);
+      background: var(--bg);
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 80px 32px 120px;
+    }
+
+    nav {
+      display: flex;
+      gap: 28px;
+      margin-bottom: 72px;
+      font-family: 'DM Mono', monospace;
+      font-size: 12px;
+      font-weight: 300;
+      letter-spacing: 0.06em;
+      text-transform: lowercase;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+
+    nav a:hover, nav a.active {
+      color: var(--text);
+    }
+
+    h1 {
+      font-family: 'EB Garamond', serif;
+      font-size: 28px;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      margin-bottom: 24px;
+    }
+
+    .role {
+      margin-bottom: 22px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .role:last-child { border-bottom: none; }
+
+    .role-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      margin-bottom: 6px;
+    }
+
+    .role-title {
+      font-size: 16px;
+      font-weight: 500;
+    }
+
+    .role-company {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px;
+      color: var(--muted);
+      text-transform: lowercase;
+    }
+
+    .role-desc {
+      font-size: 16px;
+      color: var(--muted);
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    .section-label {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px;
+      font-weight: 300;
+      letter-spacing: 0.1em;
+      text-transform: lowercase;
+      color: var(--muted);
+      margin: 32px 0 18px;
+    }
+
+    .contact {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-family: 'DM Mono', monospace;
+      font-size: 12px;
+      font-weight: 300;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 24px;
+    }
+
+    a { color: var(--accent); text-decoration: none; transition: color 0.15s; }
+    a:hover { color: var(--link-hover); }
+
+    @media (max-width: 480px) { body { padding: 48px 20px 80px; } nav { margin-bottom: 52px; } }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">home</a>
+    <a href="projects.html">projects</a>
+    <a href="work.html" class="active">work</a>
+  </nav>
+
+  <h1>Work Experience</h1>
+
+  <div class="role">
+    <div class="role-header">
+      <div>
+        <div class="role-title">Operations Analyst, Private Equity and Credit (BDC Team)</div>
+        <div class="role-company">Golub Capital — May 2024 – Aug. 2024</div>
+      </div>
+      <div class="role-company">New York, NY</div>
+    </div>
+    <p class="role-desc">Automated portfolio analysis tasks and dashboards with Python, saving 70+ hours per quarter; built spread duration models in Excel to measure SOFR impacts.</p>
+  </div>
+
+  <div class="role">
+    <div class="role-header">
+      <div>
+        <div class="role-title">Associate Researcher and MBA Teaching Assistant</div>
+        <div class="role-company">NYU Stern College of Business — March 2024 – Present</div>
+      </div>
+      <div class="role-company">New York, NY | Abu Dhabi, AE</div>
+    </div>
+    <p class="role-desc">MBA teaching assistant for Global Strategy; conducted 30+ interviews with regional leaders to build course cases.</p>
+  </div>
+
+  <div class="role">
+    <div class="role-header">
+      <div>
+        <div class="role-title">Data Analytics and Strategy, Dealership and Client Accounts</div>
+        <div class="role-company">Rolls‑Royce & BMW North America (Financial Services) — Jan. 2024 – March 2024</div>
+      </div>
+      <div class="role-company">Woodcliff Lake, NJ</div>
+    </div>
+    <p class="role-desc">Internal consultant building tools and models; built three ETL pipelines with Python/SQL to process 10k+ line datasets.</p>
+  </div>
+
+  <div class="role">
+    <div class="role-header">
+      <div>
+        <div class="role-title">Growth / GTM</div>
+        <div class="role-company">Valicit — Jan. 2023 – Jan. 2024</div>
+      </div>
+      <div class="role-company">Abu Dhabi, UAE</div>
+    </div>
+    <p class="role-desc">Account manager supporting ticketing and UX; supported events on Yas Island and DXB, contributing to ~10M AED in sales/resale.</p>
+  </div>
+
+  <div class="role">
+    <div class="role-header">
+      <div>
+        <div class="role-title">Venture Analyst</div>
+        <div class="role-company">7BC Venture Capital (Rubicon Ventures) — Dec. 2021 – Jan. 2024</div>
+      </div>
+      <div class="role-company">San Francisco, CA | Abu Dhabi, AE | Riyadh, KSA</div>
+    </div>
+    <p class="role-desc">Evaluated 50+ early-stage firms, managed founder relationships and CRM, and supported buildout of a $250M GCC fund (PPM and ops).</p>
+  </div>
+
+  <div class="role">
+    <div class="role-header">
+      <div>
+        <div class="role-title">Co‑Founder, Head of Sales & GTM</div>
+        <div class="role-company">AutoCompanion — Sep. 2020 – Aug. 2021</div>
+      </div>
+      <div class="role-company">Washington, D.C.</div>
+    </div>
+    <p class="role-desc">Built CRM, defined go‑to‑market and pricing, negotiated with JD Power, and scaled the startup to ~$1.2M ARR.</p>
+  </div>
+
+  <div class="section-label">education</div>
+  <div class="role">
+    <div class="role-header">
+      <div>
+        <div class="role-title">NYU Stern</div>
+        <div class="role-company">MBA (or stated degree) — Graduation year</div>
+      </div>
+      <div class="role-company">New York, NY</div>
+    </div>
+    <p class="role-desc">Concentration / relevant coursework can be listed here.</p>
+  </div>
+
+  <div class="section-label">skills & interests</div>
+  <p class="role-desc">Product strategy · GTM · Financial modeling · Python · ML (time series) · Data pipelines · Diligence · Travel · Aviation</p>
+
+  <div class="contact">
+    <span>Philadelphia, PA</span>
+    <a href="mailto:curtislin@nyu.edu">curtislin@nyu.edu</a>
+     <a href="mailto:cjl9507@stern.nyu.edu">cjl9507@stern.nyu.edu</a>
+    <a href="https://github.com/C-J-Lin" target="_blank">github</a>
+    <a href="https://linkedin.com/in/curtisjlin" target="_blank">linkedin</a>
+  </div>
+
+</body>
+</html>
