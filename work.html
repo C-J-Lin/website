@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Work Experience · Curtis Lin</title>
+  <meta name="description" content="Curtis Lin — professional experience in financial markets, investment research, fintech, and alternative data." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet" />
   <style>
@@ -35,7 +36,7 @@
       line-height: 1.75;
       color: var(--text);
       background: var(--bg);
-      max-width: 640px;
+      max-width: 800px;
       margin: 0 auto;
       padding: 80px 32px 120px;
     }
@@ -43,7 +44,7 @@
     nav {
       display: flex;
       gap: 28px;
-      margin-bottom: 72px;
+      margin-bottom: 64px;
       font-family: 'DM Mono', monospace;
       font-size: 12px;
       font-weight: 300;
@@ -75,34 +76,74 @@
       border-bottom: 1px solid var(--border);
     }
 
-    .role:last-child { border-bottom: none; }
+    .role:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
 
     .role-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 210px);
+      align-items: start;
       gap: 16px;
-      margin-bottom: 6px;
-    }
-
-    .role-title {
-      font-size: 16px;
-      font-weight: 500;
+      margin-bottom: 9px;
     }
 
     .role-company {
-      font-family: 'DM Mono', monospace;
-      font-size: 11px;
-      color: var(--muted);
-      text-transform: lowercase;
+      font-size: 21px;
+      font-weight: 500;
+      line-height: 1.25;
     }
 
-    .role-desc {
-      font-size: 16px;
-      color: var(--muted);
+    .role-title {
+      font-size: 17px;
+      line-height: 1.4;
+      margin-top: 3px;
+    }
+
+    .role-meta {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px;
       line-height: 1.6;
+      color: var(--muted);
+      text-align: right;
+      padding-top: 4px;
+    }
+
+    .role-meta span { display: block; }
+    .role-location { margin-top: 3px; }
+
+    .role-desc {
+      font-size: 17px;
+      color: var(--muted);
+      line-height: 1.55;
       margin: 0;
     }
+
+    .education-detail { margin-top: 18px; }
+
+    .detail-heading {
+      font-size: 17px;
+      font-weight: 500;
+      line-height: 1.4;
+      margin-bottom: 5px;
+    }
+
+    .course-list {
+      padding-left: 19px;
+      font-size: 17px;
+      line-height: 1.5;
+      color: var(--muted);
+    }
+
+    .course-list li { margin-bottom: 4px; }
+    .course-list strong { font-weight: 500; }
+    .course-code {
+      display: block;
+      font-family: 'DM Mono', monospace;
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.5;
+    }
+
+    .course-description { display: block; }
 
     .section-label {
       font-family: 'DM Mono', monospace;
@@ -130,107 +171,189 @@
     a { color: var(--accent); text-decoration: none; transition: color 0.15s; }
     a:hover { color: var(--link-hover); }
 
-    @media (max-width: 480px) { body { padding: 48px 20px 80px; } nav { margin-bottom: 52px; } }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+    @media (max-width: 600px) {
+      body { padding: 48px 24px 80px; }
+      nav { margin-bottom: 44px; }
+      .role-header { grid-template-columns: 1fr; gap: 5px; }
+      .role-meta { text-align: left; padding-top: 0; }
+      .role-location { margin-top: 1px; }
+      .role-company { font-size: 20px; }
+    }
   </style>
 </head>
 <body>
 
-  <nav>
+  <nav aria-label="Main navigation">
     <a href="index.html">home</a>
     <a href="projects.html">projects</a>
-    <a href="work.html" class="active">work</a>
+    <a href="work.html" class="active" aria-current="page">work</a>
   </nav>
 
-  <h1>Work Experience</h1>
+  <main>
+    <section aria-labelledby="experience-heading">
+      <h1 id="experience-heading">Work Experience</h1>
+      <article class="role">
+        <div class="role-header">
+          <div class="role-identity">
+            <h2 class="role-company">Taekus</h2>
+            <p class="role-title">Product Manager · Loyalty Partnerships Manager · Operations &amp; Growth</p>
+          </div>
+          <div class="role-meta">
+            <span>July 2026 – Present</span>
+          </div>
+        </div>
+        <p class="role-desc">Led technical product development and alternative data acquisition through web scraping, API integrations, and data engineering. Managed engineering workflows, strategic partnerships, hiring, and commercial accounts representing approximately $4M in annualized transaction volume.</p>
+      </article>
 
-  <div class="role">
-    <div class="role-header">
-      <div>
-        <div class="role-title">Operations Analyst, Private Equity and Credit (BDC Team)</div>
-        <div class="role-company">Golub Capital — May 2024 – Aug. 2024</div>
-      </div>
-      <div class="role-company">New York, NY</div>
-    </div>
-    <p class="role-desc">Automated portfolio analysis tasks and dashboards with Python, saving 70+ hours per quarter; built spread duration models in Excel to measure SOFR impacts.</p>
-  </div>
+      <article class="role">
+        <div class="role-header">
+          <div class="role-identity">
+            <h2 class="role-company">NYU Stern College of Business</h2>
+            <p class="role-title">Associate Researcher &amp; MBA Teaching Assistant</p>
+          </div>
+          <div class="role-meta">
+            <span>March 2024 – Present</span>
+          <span class="role-location">New York, NY · Abu Dhabi, UAE</span>
+          </div>
+        </div>
+        <p class="role-desc">Research and MBA course development in global strategy and political economy, with an emphasis on sovereign investment, financial markets, and the Middle East. Interviewed 30+ regional leaders in finance, AI, and investing.</p>
+      </article>
 
-  <div class="role">
-    <div class="role-header">
-      <div>
-        <div class="role-title">Associate Researcher and MBA Teaching Assistant</div>
-        <div class="role-company">NYU Stern College of Business — March 2024 – Present</div>
-      </div>
-      <div class="role-company">New York, NY | Abu Dhabi, AE</div>
-    </div>
-    <p class="role-desc">MBA teaching assistant for Global Strategy; conducted 30+ interviews with regional leaders to build course cases.</p>
-  </div>
+      <article class="role">
+        <div class="role-header">
+          <div class="role-identity">
+            <h2 class="role-company">NYU Stern College of Business</h2>
+            <p class="role-title">Hedge Fund Research Analyst — Student Hedge Fund</p>
+          </div>
+          <div class="role-meta">
+            <span>Aug. 2024 – May 2025</span>
+          <span class="role-location">New York, NY · Abu Dhabi, UAE</span>
+          </div>
+        </div>
+        <p class="role-desc">Pitched three equity and commodities strategies generating an 8% paper P&amp;L. Developed machine learning signals for energy markets and identified cross-listed equity arbitrage opportunities with FX-adjusted spreads above 0.5%.</p>
+      </article>
 
-  <div class="role">
-    <div class="role-header">
-      <div>
-        <div class="role-title">Data Analytics and Strategy, Dealership and Client Accounts</div>
-        <div class="role-company">Rolls‑Royce & BMW North America (Financial Services) — Jan. 2024 – March 2024</div>
-      </div>
-      <div class="role-company">Woodcliff Lake, NJ</div>
-    </div>
-    <p class="role-desc">Internal consultant building tools and models; built three ETL pipelines with Python/SQL to process 10k+ line datasets.</p>
-  </div>
+      <article class="role">
+        <div class="role-header">
+          <div class="role-identity">
+            <h2 class="role-company">Golub Capital</h2>
+            <p class="role-title">Summer Analyst, Private Credit (BDC Team)</p>
+          </div>
+          <div class="role-meta">
+            <span>May 2024 – Aug. 2024</span>
+          <span class="role-location">New York, NY</span>
+          </div>
+        </div>
+        <p class="role-desc">Automated portfolio performance analysis across $20B+ in AUM using Python, saving 70+ hours per quarter. Developed spread duration models to assess the impact of SOFR movements.</p>
+      </article>
 
-  <div class="role">
-    <div class="role-header">
-      <div>
-        <div class="role-title">Growth / GTM</div>
-        <div class="role-company">Valicit — Jan. 2023 – Jan. 2024</div>
-      </div>
-      <div class="role-company">Abu Dhabi, UAE</div>
-    </div>
-    <p class="role-desc">Account manager supporting ticketing and UX; supported events on Yas Island and DXB, contributing to ~10M AED in sales/resale.</p>
-  </div>
+      <article class="role">
+        <div class="role-header">
+          <div class="role-identity">
+            <h2 class="role-company">Rolls-Royce &amp; BMW North America (Financial Services)</h2>
+            <p class="role-title">Data Analytics and Strategy, Dealership and Client Accounts</p>
+          </div>
+          <div class="role-meta">
+            <span>Jan. 2024 – March 2024</span>
+          <span class="role-location">Woodcliff Lake, NJ</span>
+          </div>
+        </div>
+        <p class="role-desc">Built analytical tools and financial models as an internal consultant, including three Python and SQL ETL pipelines for datasets exceeding 10,000 records.</p>
+      </article>
 
-  <div class="role">
-    <div class="role-header">
-      <div>
-        <div class="role-title">Venture Analyst</div>
-        <div class="role-company">7BC Venture Capital (Rubicon Ventures) — Dec. 2021 – Jan. 2024</div>
-      </div>
-      <div class="role-company">San Francisco, CA | Abu Dhabi, AE | Riyadh, KSA</div>
-    </div>
-    <p class="role-desc">Evaluated 50+ early-stage firms, managed founder relationships and CRM, and supported buildout of a $250M GCC fund (PPM and ops).</p>
-  </div>
+      <article class="role">
+        <div class="role-header">
+          <div class="role-identity">
+            <h2 class="role-company">Valicit</h2>
+            <p class="role-title">Growth / GTM</p>
+          </div>
+          <div class="role-meta">
+            <span>Jan. 2023 – Jan. 2024</span>
+          <span class="role-location">Abu Dhabi, UAE</span>
+          </div>
+        </div>
+        <p class="role-desc">Supported account management, ticketing, and user experience for events on Yas Island and in Dubai, contributing to approximately AED 10M in sales and resale volume.</p>
+      </article>
 
-  <div class="role">
-    <div class="role-header">
-      <div>
-        <div class="role-title">Co‑Founder, Head of Sales & GTM</div>
-        <div class="role-company">AutoCompanion — Sep. 2020 – Aug. 2021</div>
-      </div>
-      <div class="role-company">Washington, D.C.</div>
-    </div>
-    <p class="role-desc">Built CRM, defined go‑to‑market and pricing, negotiated with JD Power, and scaled the startup to ~$1.2M ARR.</p>
-  </div>
+      <article class="role">
+        <div class="role-header">
+          <div class="role-identity">
+            <h2 class="role-company">7BC Venture Capital (Rubicon Ventures)</h2>
+            <p class="role-title">Venture Analyst</p>
+          </div>
+          <div class="role-meta">
+            <span>Dec. 2021 – Jan. 2024</span>
+          <span class="role-location">San Francisco, CA · Abu Dhabi, UAE · Riyadh, KSA</span>
+          </div>
+        </div>
+        <p class="role-desc">Evaluated 50+ early-stage companies, managed founder relationships, and supported the development of a $250M GCC-focused fund, including offering materials and fund operations.</p>
+      </article>
 
-  <div class="section-label">education</div>
-  <div class="role">
-    <div class="role-header">
-      <div>
-        <div class="role-title">NYU Stern</div>
-        <div class="role-company">MBA (or stated degree) — Graduation year</div>
-      </div>
-      <div class="role-company">New York, NY</div>
-    </div>
-    <p class="role-desc">Concentration / relevant coursework can be listed here.</p>
-  </div>
+      <article class="role">
+        <div class="role-header">
+          <div class="role-identity">
+            <h2 class="role-company">AutoCompanion</h2>
+            <p class="role-title">Co-Founder, Head of Sales &amp; GTM</p>
+          </div>
+          <div class="role-meta">
+            <span>Sep. 2020 – Aug. 2021</span>
+          <span class="role-location">Washington, D.C.</span>
+          </div>
+        </div>
+        <p class="role-desc">Built the CRM, defined go-to-market and pricing strategy, negotiated with J.D. Power, and scaled the startup to approximately $1.2M ARR.</p>
+      </article>
+    </section>
 
-  <div class="section-label">skills & interests</div>
-  <p class="role-desc">Product strategy · GTM · Financial modeling · Python · ML (time series) · Data pipelines · Diligence · Travel · Aviation</p>
+    <section aria-labelledby="education-heading">
+      <h2 class="section-label" id="education-heading">Education</h2>
+      <article class="role">
+        <div class="role-header">
+          <div class="role-identity">
+            <h2 class="role-company">New York University (NYU)</h2>
+            <p class="role-title">Business, Finance</p>
+          </div>
+          <div class="role-meta">
+            <span>May 2025</span>
+          </div>
+        </div>
+        <p class="role-desc">Full-tuition scholarship recipient.</p>
 
-  <div class="contact">
+        <div class="education-detail">
+          <h3 class="detail-heading">Selected Coursework</h3>
+          <ul class="course-list">
+            <li>
+              <strong>Accounting and Modeling for Alternatives</strong> — <em>Renewable Energy and Electric Vehicles</em>
+              <span class="course-code">ACCT-UB.0053 / ACCT-GB.3153</span>
+              <span class="course-description">Accounting and financial analysis of the electric vehicle industry.</span>
+            </li>
+            <li>Equity Valuation — Aswath Damodaran</li>
+            <li>Corporate Finance</li>
+            <li>Financial Markets</li>
+          </ul>
+        </div>
+
+        <div class="education-detail">
+          <h3 class="detail-heading">Capstone — Used Vehicle Price Forecasting</h3>
+          <p class="role-desc">Developed OLS regression and AI/ML predictive models using CarGurus and the Manheim Used Vehicle Value Index to forecast used vehicle prices in relation to inflation and durable goods cycles.</p>
+        </div>
+      </article>
+    </section>
+
+    <section aria-labelledby="skills-heading">
+      <h2 class="section-label" id="skills-heading">Skills &amp; Interests</h2>
+      <p class="role-desc">Investment research · Financial modeling · Alternative data · Web scraping · Data engineering · Python · C++ · SQL · Redis · Machine learning · Product management · Aviation</p>
+    </section>
+  </main>
+
+  <footer class="contact">
     <span>Philadelphia, PA</span>
     <a href="mailto:curtislin@nyu.edu">curtislin@nyu.edu</a>
-     <a href="mailto:cjl9507@stern.nyu.edu">cjl9507@stern.nyu.edu</a>
-    <a href="https://github.com/C-J-Lin" target="_blank">github</a>
-    <a href="https://linkedin.com/in/curtisjlin" target="_blank">linkedin</a>
-  </div>
+    <a href="mailto:cjl9507@stern.nyu.edu">cjl9507@stern.nyu.edu</a>
+    <a href="https://github.com/C-J-Lin" target="_blank" rel="noopener noreferrer">github</a>
+    <a href="https://linkedin.com/in/curtisjlin" target="_blank" rel="noopener noreferrer">linkedin</a>
+  </footer>
 
 </body>
 </html>
